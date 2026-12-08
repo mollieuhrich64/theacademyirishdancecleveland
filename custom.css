@@ -1,6 +1,24 @@
 [data-theme='minimal'] {
   --color-black: #000814;
   --color-white: #ffffff;
-  --color-green:#234F1E;
+  --color-primary:#234F1E;
   --color-grey:#7f7f7f;
+}
+
+#class-camp {
+  background-image: url("img/TIOC\ picure\ holding.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#class-beginer {
+  background-image: url("img/practice\ shot\ 1.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+#class-champ {
+  background-image: url("img/carleigh\ 4th\ place.jpg");
+  background-size: cover;
+  background-position: center;
 }
